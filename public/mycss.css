@@ -6,10 +6,10 @@
 body {
     margin: 0;
     min-height: 100vh;
-    background-color: #e8f5e9; /* พื้นหลังสีเขียวอ่อนตามโค้ดเดิม */
+    background-color: #fffde7; /* พื้นหลังสีเหลืองอ่อนพาสเทล */
     display: flex;
-    justify-content: center;   /* จัดกึ่งกลางแนวนอน */
-    align-items: center;       /* จัดกึ่งกลางแนวตั้ง */
+    justify-content: center;
+    align-items: center;
     padding: 30px 15px;
     color: #334155;
 }
@@ -17,12 +17,12 @@ body {
 /* กล่องการ์ดครอบฟอร์ม */
 .form-card {
     background-color: #ffffff;
-    border: 2px solid #f8bbd0;
+    border: 2px solid #f48fb1;
     border-radius: 16px;
     padding: 35px 40px;
     width: 100%;
     max-width: 560px;
-    box-shadow: 0 10px 25px rgba(216, 27, 96, 0.1);
+    box-shadow: 0 10px 25px rgba(244, 143, 177, 0.25);
 }
 
 /* หัวข้อฟอร์ม */
@@ -69,8 +69,8 @@ input[type="text"]:focus,
 input[type="date"]:focus,
 select:focus,
 textarea:focus {
-    border-color: #d81b60;
-    box-shadow: 0 0 0 3px rgba(216, 27, 96, 0.15);
+    border-color: #fbc02d;
+    box-shadow: 0 0 0 3px rgba(251, 192, 45, 0.25);
 }
 
 input[type="file"] {
@@ -121,20 +121,20 @@ textarea {
 }
 
 .btn-reset {
-    background-color: #f1f5f9;
-    color: #475569;
-    border: 1px solid #cbd5e1;
+    background-color: #fff9c4; /* ปุ่ม Reset สีเหลืองอ่อน */
+    color: #8d6e63;
+    border: 1px solid #fdd835;
 }
 
 .btn-reset:hover {
-    background-color: #e2e8f0;
+    background-color: #fff59d;
 }
 
 .btn-submit {
-    background-color: #d81b60;
+    background-color: #ec407a; /* ปุ่ม Submit สีชมพู */
     color: #ffffff;
 }
 
 .btn-submit:hover {
-    background-color: #ad1457;
+    background-color: #d81b60;
 }
